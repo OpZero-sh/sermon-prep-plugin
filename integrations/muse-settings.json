@@ -4,6 +4,10 @@
     "sermon-prep": {
       "type": "streamable-http",
       "url": "https://sermon-prep.mcp.opzero.sh/mcp"
+    },
+    "church-fathers-library": {
+      "type": "streamable-http",
+      "url": "https://church-fathers-library.mcp.opzero.sh/mcp"
     }
   }
 }

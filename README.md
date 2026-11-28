@@ -25,7 +25,7 @@ In Claude Code, run these commands in a session and reload plugins if prompted.
 /plugin install sermon-prep@opzero
 ```
 
-In Claude chat or Cowork, open the installed plugin’s Connectors tab and connect the public Scripture Lookup and Church Fathers Library services. Sign in to Sermon Prep to use the passage desk and your private sermon library.
+In Claude chat or Cowork, open the installed plugin’s Connectors tab and connect the public Scripture Lookup service. Sign in with a free OpZero account to Church Fathers Library, and to Sermon Prep to use the passage desk and your private sermon library.
 
 ## What is included
 
@@ -58,10 +58,10 @@ The plugin talks to three remote MCP servers run by OpZero. It contacts no other
 | Connector | Host | Sign in | What it receives |
 | --- | --- | --- | --- |
 | Sermon Prep | `sermon-prep.mcp.opzero.sh` | OpZero account | The passages, words and research themes you study, and the sermon titles, dates, drafts, outlines, notes and citations you choose to save |
-| Church Fathers Library | `church-fathers-library.mcp.opzero.sh` | None | Title words, volume ids and section ids |
+| Church Fathers Library | `church-fathers-library.mcp.opzero.sh` | OpZero account | Title words, volume ids and section ids, with your OpZero user id and sign in email so it can admit you |
 | Scripture Lookup | `scripture-mcp.mcp.opzero.sh` | None | Verse references and search words |
 
-The two public services state that they do not store requests. Sermon Prep stores what you save under your account until you delete it. Its privacy policy says it does not log the passages you study or the themes you search. To answer a study request, the Sermon Prep service itself asks other services for public data: its sibling OpZero services receive the passage, word or date, OpenAlex receives a research theme you search, and the DOI registry receives the DOI of a study you save. The policy says none of them receives your name, your account or your sermon. Exports are returned to you in Claude and are not sent anywhere.
+Church Fathers Library and Scripture Lookup state that they do not store requests; Church Fathers Library stores nothing per user. Sermon Prep stores what you save under your account until you delete it. Its privacy policy says it does not log the passages you study or the themes you search. To answer a study request, the Sermon Prep service itself asks other services for public data: its sibling OpZero services receive the passage, word or date, OpenAlex receives a research theme you search, and the DOI registry receives the DOI of a study you save. The policy says none of them receives your name, your account or your sermon. Exports are returned to you in Claude and are not sent anywhere.
 
 The repository also holds settings files for other assistants. Claude does not run them, and nothing in the plugin calls them. The two scripts that use them are not in this repository. They live in the catalog repository, [OpZero-sh/plugins](https://github.com/OpZero-sh/plugins).
 

@@ -17,7 +17,8 @@
       "volume_contents",
       "find_sections",
       "read_section"
-    ]
+    ],
+    "token_env": "CHURCH_FATHERS_ACCESS_TOKEN"
   },
   "scripture": {
     "url": "https://scripture-mcp.mcp.opzero.sh/mcp",
