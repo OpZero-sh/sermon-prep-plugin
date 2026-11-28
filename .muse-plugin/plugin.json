@@ -33,11 +33,6 @@
     ],
     "mcpServers": [
       {
-        "id": "fathers",
-        "transport": "http",
-        "url": "https://church-fathers-library.mcp.opzero.sh/mcp"
-      },
-      {
         "id": "scripture",
         "transport": "http",
         "url": "https://scripture-mcp.mcp.opzero.sh/mcp"

@@ -28,7 +28,7 @@ The example script is not in this repository. Clone [OpZero-sh/plugins](https://
 python3 ../plugins/tools/grok_example.py --dry-run 'Study John 15:1–5 and find one early interpretation I can read in context.'
 ```
 
-For authenticated connections, obtain a current end-user OAuth access token for each named OpZero service in your application’s sign-in flow. Supply the unprefixed token in `SERMON_PREP_ACCESS_TOKEN`. Your application manages consent, refresh and storage. The example attaches each token only to its own MCP server.
+For authenticated connections, obtain a current end-user OAuth access token for each named OpZero service in your application’s sign-in flow. Supply the unprefixed Sermon Prep token in `SERMON_PREP_ACCESS_TOKEN` and the Church Fathers Library token in `CHURCH_FATHERS_ACCESS_TOKEN`. Your application manages consent, refresh and storage. The example attaches each token only to its own MCP server.
 
 [Remote MCP tools in the xAI API](https://docs.x.ai/developers/tools/remote-mcp)
 
@@ -46,6 +46,7 @@ For signed-in connections, merge the entries from [the settings fragment](integr
 
 ```sh
 muse mcp login sermon-prep
+muse mcp login church-fathers-library
 ```
 
 [How Muse handles OAuth](https://meta-models.github.io/muse-code-sdk/next/guides/extend/mcp-servers/)
